@@ -1,0 +1,13 @@
+*.tfstate
+*.tfstate.backup
+
+
+.terraform/
+
+
+__pycache__/
+*.zip
+
+
+.DS_Store
+Thumbs.db
